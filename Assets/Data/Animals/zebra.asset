@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1e73e4e4d09ff640b8bc36fccd767ae, type: 3}
+  m_Name: zebra
+  m_EditorClassIdentifier: 
+  animalId: zebra
+  displayName: "\uC5BC\uB8E9\uB9D0"
+  icon: {fileID: 21300000, guid: ebaf04e608e0e754aa72c094b514528a, type: 3}
+  maxHealth: 30
+  damage: 4
+  moveSpeed: 1.2
+  attackInterval: 1
+  range: 1
+  unitPrefab: {fileID: 470289937869288301, guid: 50c70de48d0e3c14aa74335f49c47f0f, type: 3}
